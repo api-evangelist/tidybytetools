@@ -66,7 +66,7 @@
 
 Tidy Byte Tools provides a suite of small, pure‑compute HTTP endpoints that clean and transform messy data. The API offers utilities such as JSON repair, Base64 encoding/decoding, text hashing, Markdown chunking, YAML↔JSON conversion, XML↔JSON conversion, HTML sanitisation, date‑time parsing, UUID/ULID generation, JWT decoding, cron parsing, barcode checksum validation, SQL formatting, and unit conversion. All endpoints are free to try with generous rate limits and no required authentication for basic use, making it ideal for developers and AI agents needing quick data manipulation at the edge.
 
-**Areas:** Data-Transformation · Utilities · Free · API · Edge-Computing
+**Areas:** Data Transformation · Utilities · Free · Edge Computing · API
 
 ## Tidy Byte Tools on APIs.io
 
@@ -105,36 +105,39 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://tidybytetools.tidybytetools.workers.dev)
 - [Documentation](https://tidybytetools.tidybytetools.workers.dev/apis.json)
+- [Getting started](https://tidybytetools.tidybytetools.workers.dev/#tools)
+- [API reference](https://tidybytetools.tidybytetools.workers.dev/apis.json)
 - [Pricing](https://tidybytetools.tidybytetools.workers.dev/pricing)
+- [GitHub](https://github.com/tidybytetools)
 
 ## API Evangelist rating
 
-**Kin Score 22.2** — emerging · rubric 0.28.0 · scored 2026-11-18
+**Kin Score 20.0** — emerging · rubric 0.30.0 · scored 2026-11-29
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
 | Contract quality | 0.0 |
-| Contract governance | 65.5 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 35.0 |
+| Contract governance | 18.2 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 49.4 |
 | Access clarity | 8.5 |
 
-**Agent readiness 16.1** — agent-aware
+**Agent readiness 5.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | derived (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | unknown |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -146,6 +149,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 9.0** — Energy & Utilities
 
